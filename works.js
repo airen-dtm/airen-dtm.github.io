@@ -20,6 +20,19 @@
 
 window.WORKS = [
   {
+    id: "IWE_E52pobE",
+    published: true,
+    title: "サインはB -アイ Solo Ver.-",
+    original: "B小町 アイ (CV:高橋李依)",
+    singer: "宮凹みる",
+    role: "Inst",
+    date: "2026-11-29",
+    start: 0,
+    point: "",
+    instShort: "AfGxNDyFNzM",
+    client: "miyaomiru",
+  },
+  {
     id: "ON9TcGaKfb4",
     published: true,
     instShort: "y2OnsbNiDdQ",
