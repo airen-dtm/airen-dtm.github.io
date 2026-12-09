@@ -20,6 +20,18 @@
 
 window.WORKS = [
   {
+    id: "pZp249XU4JA",
+    published: true,
+    title: "Departures 〜あなたにおくるアイの歌〜",
+    original: "EGOIST",
+    singer: "りーす",
+    role: "Inst+MIX",
+    date: "2026-12-07",
+    start: 0,
+    point: "",
+    client: "ries",
+  },
+  {
     id: "IWE_E52pobE",
     published: true,
     title: "サインはB -アイ Solo Ver.-",
