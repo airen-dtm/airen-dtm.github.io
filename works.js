@@ -29,6 +29,7 @@ window.WORKS = [
     date: "2026-12-17",
     start: 0,
     point: "",
+    instShort: "V1tZLTZTqG0",
     client: "miu",
   },
   {
