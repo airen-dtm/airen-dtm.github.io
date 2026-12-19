@@ -29,6 +29,7 @@ window.WORKS = [
     date: "2026-12-07",
     start: 0,
     point: "",
+    instShort: "7i6Xigl6ngI",
     client: "ries",
   },
   {
