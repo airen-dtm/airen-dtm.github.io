@@ -20,6 +20,18 @@
 
 window.WORKS = [
   {
+    id: "G7xiffvNDxM",
+    published: true,
+    title: "シャウト・シャトル",
+    original: "MEGAFON",
+    singer: "miu",
+    role: "Inst",
+    date: "2026-12-17",
+    start: 0,
+    point: "",
+    client: "miu",
+  },
+  {
     id: "pZp249XU4JA",
     published: true,
     title: "Departures 〜あなたにおくるアイの歌〜",
